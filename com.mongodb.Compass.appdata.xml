@@ -28,9 +28,13 @@
     <developer_name>MongoDB Inc.</developer_name>
     <launchable type="desktop-id">com.mongodb.Compass.desktop</launchable>
     <releases>
+        <release version="1.53.4" date="2026-12-01">
+            <url type="details">https://github.com/mongodb-js/compass/releases/tag/v1.53.4</url>
+            <description></description>
+        </release>
         <release version="1.53.3" date="2026-11-20">
             <url type="details">https://github.com/mongodb-js/compass/releases/tag/v1.53.3</url>
-            <description></description>
+            <description/>
         </release>
         <release version="1.53.2" date="2026-10-27">
             <description/>
