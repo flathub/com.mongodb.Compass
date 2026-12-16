@@ -59,8 +59,8 @@
                     "only-arches": [
                         "x86_64"
                     ],
-                    "url": "https://github.com/mongodb-js/compass/releases/download/v1.53.4/mongodb-compass-1.53.4-linux-x64.tar.gz",
-                    "sha256": "fe811fc3c7a3128d75971646976a6e81664c9dffeba81048ebe870be80a78631",
+                    "url": "https://github.com/mongodb-js/compass/releases/download/v1.54.0/mongodb-compass-1.54.0-linux-x64.tar.gz",
+                    "sha256": "7090b55816957e9ed691c5781168f2cfaa4c63811bce4ad3a6ce111af8bdbb49",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/mongodb-js/compass/releases/latest",
